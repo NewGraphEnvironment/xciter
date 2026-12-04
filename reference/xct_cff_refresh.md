@@ -102,7 +102,7 @@ xct_cff_refresh(
   desc = file.path(d, "DESCRIPTION"),
   today = as.Date("2026-10-31")
 )
-#> /tmp/RtmpbHMwKf/report_1cf85b2ef241/CITATION.cff refreshed: version 0.2.0 dated 2026-10-31 (no DOI)
+#> /tmp/RtmppMlWMD/report_1bca42ab5c3a/CITATION.cff refreshed: version 0.2.0 dated 2026-10-31 (no DOI)
 cat(readLines(file.path(d, "CITATION.cff")), sep = "\n")
 #> cff-version: 1.2.0
 #> message: If you use this report, please cite it as below.
