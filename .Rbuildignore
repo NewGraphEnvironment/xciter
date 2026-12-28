@@ -10,3 +10,5 @@
 ^\.git$
 ^CITATION\.cff$
 ^\.claude$
+^\.pre-commit-config\.yaml$
+^\.gitleaks\.toml$
